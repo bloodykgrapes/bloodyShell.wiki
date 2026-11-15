@@ -3,8 +3,6 @@
 > [!NOTE]
 > These are bundled niri bindings. <kbd>Super</kbd> is the Meta key.
 
-Import Compositor from Settings → Updates to install the bundled bindings. Shell shortcuts require the `bloodyShell` command in PATH; log out and back in after installation.
-
 ---
 
 ### Window Management
