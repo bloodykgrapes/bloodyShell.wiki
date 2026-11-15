@@ -1,5 +1,3 @@
-<h1 align="center">KEYBINDS</h1>
-
 > [!NOTE]
 > These are bundled niri bindings. <kbd>Super</kbd> is the Meta key.
 
